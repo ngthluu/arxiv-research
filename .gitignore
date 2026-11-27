@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/
+evals/results/
+evals/.cache/
+tests/fixtures/corpus/*.pdf
+.my-dev-skills/
+.chainlit/translations/
+.files/
+.DS_Store
+.ruff_cache/
